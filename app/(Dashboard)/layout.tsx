@@ -15,7 +15,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
   const [isChecking, setIsChecking] = useState(true);
 
   useEffect(() => {
-    // Check authentication
+    // Cek Authentikasi
     if (!isAuthenticated()) {
       router.push('/login');
       return;
@@ -23,7 +23,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
     setIsChecking(false);
   }, [router]);
 
-  // Show nothing while checking auth
+  // Tampilkan nothing saat tidak ada autentikasi
   if (isChecking) {
     return null;
   }
